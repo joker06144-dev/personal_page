@@ -18,8 +18,8 @@
     .item{display:flex;justify-content:space-between;gap:20px;padding:15px 2px;border-bottom:1px solid #292929;font-size:14px}
     .item span:first-child{color:#888}
     .item span:last-child{color:#eee}
-    .motto{margin:30px 0 0;color:#c9b98e;font-size:15px;letter-spacing:2px;perspective:500px;animation:slide-bck-center .8s cubic-bezier(.25,.46,.45,.94) both}
-    @keyframes slide-bck-center{0%{transform:translateZ(0);opacity:0}100%{transform:translateZ(-80px);opacity:1}}
+    .motto{display:inline-block;margin:30px 0 0;color:#c9b98e;font-size:15px;letter-spacing:2px;transform-origin:top center;animation:swing 1.2s ease-in-out infinite}
+    @keyframes swing{0%,100%{transform:rotate(0deg)}20%{transform:rotate(15deg)}40%{transform:rotate(-10deg)}60%{transform:rotate(5deg)}80%{transform:rotate(-5deg)}}
     .foot{margin-top:34px;color:#555;font-size:10px;letter-spacing:2px}
     @media(prefers-reduced-motion:reduce){.motto{animation:none}}
     @media(max-width:420px){.card{padding:30px 22px}h1{font-size:25px}}
