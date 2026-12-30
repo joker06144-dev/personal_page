@@ -27,16 +27,14 @@
       box-shadow: 0 28px 90px rgba(0,0,0,.65);
     }
     .avatar {
-      width: 88px;
-      height: 88px;
+      width: 148px;
+      height: 148px;
       margin: 0 auto 22px;
-      display: grid;
-      place-items: center;
-      border-radius: 22px;
-      background: #e5e5e5;
-      color: #101010;
-      font-size: 40px;
-      font-weight: 800;
+      display: block;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #333;
+      box-shadow: 0 8px 30px rgba(0,0,0,.5);
     }
     h1 { margin: 0 0 9px; font-size: 32px; letter-spacing: 2px; }
     .subtitle { margin: 0 0 32px; color: #858585; }
@@ -54,7 +52,7 @@
 </head>
 <body>
   <main class="profile">
-    <div class="avatar" aria-hidden="true">林</div>
+    <img class="avatar" src="images.jfif" alt="林祐霆的個人照片">
     <h1>林祐霆</h1>
     <p class="subtitle">你好，歡迎來到我的個人頁面</p>
     <section class="details" aria-label="個人介紹">
